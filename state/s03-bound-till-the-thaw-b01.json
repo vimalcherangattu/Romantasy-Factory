@@ -3,7 +3,7 @@
   "series_id": "s03-bound-till-the-thaw",
   "number": 1,
   "title": "Bound till the Thaw",
-  "status": "review",
+  "status": "approved",
   "stage": "S3",
   "done": [
     "S3",
@@ -1041,7 +1041,7 @@
   "asin": null,
   "created_at": "2026-10-19T17:50:53",
   "review_at": "2026-11-07T19:27:29",
-  "approved_at": null,
+  "approved_at": "2026-12-05T14:55:26",
   "published_at": null,
   "history": [
     {
@@ -2251,9 +2251,13 @@
     {
       "at": "2026-11-07T19:27:29",
       "event": "done: review sheet"
+    },
+    {
+      "at": "2026-12-05T14:55:26",
+      "event": "approved by owner"
     }
   ],
-  "updated_at": "2026-12-05T14:54:42",
+  "updated_at": "2026-12-05T14:55:26",
   "midpoint_chapter": 16,
   "continuity_attempts": 0,
   "continuity_last_errors": null,
