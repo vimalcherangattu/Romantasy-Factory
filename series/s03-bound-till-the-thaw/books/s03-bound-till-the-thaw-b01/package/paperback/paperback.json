@@ -1,5 +1,16 @@
 {
   "pages": 309,
   "gutter_in": 0.625,
-  "interior": "interior.pdf"
+  "interior": "interior.pdf",
+  "spine_in": 0.7725,
+  "wrap_in": [
+    12.0233,
+    8.75
+  ],
+  "wrap_px": [
+    3607,
+    2625
+  ],
+  "spine_text": "BOUND TILL THE THAW     MIRA SANGLA",
+  "paper": "cream"
 }
