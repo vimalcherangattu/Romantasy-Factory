@@ -1,5 +1,16 @@
 {
   "pages": 307,
   "gutter_in": 0.625,
-  "interior": "interior.pdf"
+  "interior": "interior.pdf",
+  "spine_in": 0.7675,
+  "wrap_in": [
+    12.0167,
+    8.75
+  ],
+  "wrap_px": [
+    3605,
+    2625
+  ],
+  "spine_text": "THE WINTER OATH     MIRA SANGLA",
+  "paper": "cream"
 }

@@ -2504,7 +2504,7 @@
       "event": "done: review sheet"
     }
   ],
-  "updated_at": "2026-11-21T21:37:36",
+  "updated_at": "2026-12-05T14:54:59",
   "midpoint_chapter": 16,
   "continuity_attempts": 1,
   "continuity_last_errors": 1,
@@ -2526,5 +2526,6 @@
     "notes": "series/s03-bound-till-the-thaw/books/s03-bound-till-the-thaw-b02/beta-notes-3.md"
   },
   "beta_rounds": 2,
-  "pending_owner_notes": null
+  "pending_owner_notes": null,
+  "cover_tool": "ElevenLabs (FLUX 3 Image)"
 }
