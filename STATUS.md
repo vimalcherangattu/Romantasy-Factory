@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 ## Current state
 - Live on KDP (pen name Anya Kalloor, series The Odiyan Contracts):
@@ -24,7 +24,8 @@ Last updated: 2026-12-06
 ## Next step
 - Each night run syncs live books first: when a "Publish <title> on KDP" task is done with an ASIN,
   run `factory published <id> --asin <ASIN>`. That frees the buffer, and s03 b03 starts.
-- Next run: Sun night (Mon 7 Dec, 00:52 IST).
+- 30 Nov slot missed: the KDP desk's uploads are blocked (6 Dec: its browser can't read the
+  upload files). Crown of Night and parenting Book 1 still wait. Next run: Sat night (Sun 13 Dec).
 
 ## Known issues
 - CLAUDE.md still says the owner approves each book and confirms Publish. The 28 Nov and 5 Dec
