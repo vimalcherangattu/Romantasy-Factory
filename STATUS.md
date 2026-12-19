@@ -25,8 +25,7 @@ Last updated: 2026-12-20
 - Each night run syncs live books first: when a "Publish <title> on KDP" task is done with an ASIN,
   run `factory published <id> --asin <ASIN>`. That frees the buffer, and s03 b03 starts.
 - KDP desk still blocked as of 20 Dec (no Publish task done since 6 Dec: its browser can't read
-  the upload files). Nothing live since Oath of Claws; 30 Nov, 7 Dec, 14 Dec slots missed.
-  Next run: Sun 20 Dec night.
+  the upload files). Nothing live since Oath of Claws; 3 slots missed. Next run: Sun 20 Dec.
 
 ## Known issues
 - CLAUDE.md still says the owner approves each book and confirms Publish. The 28 Nov and 5 Dec
